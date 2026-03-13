@@ -1,0 +1,5 @@
+body { font-family: sans-serif; display: flex; justify-content: center; margin-top: 50px; }
+.todo-container { width: 300px; }
+input { width: 70%; padding: 8px; }
+button { padding: 8px; }
+li { margin-top: 5px; cursor: pointer; }
